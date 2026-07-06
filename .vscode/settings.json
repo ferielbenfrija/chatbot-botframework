@@ -1,0 +1,8 @@
+{
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/3c3b6d94-78ba-4830-b73c-a8e2b2835dae/resourceGroups/ferielbenfrija/providers/Microsoft.Web/sites/chatbot-backend-feriel",
+    "appService.deploySubpath": "."
+}

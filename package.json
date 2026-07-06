@@ -1,0 +1,20 @@
+{
+  "name": "chatbot-botframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/storage-blob": "^12.32.0",
+    "botbuilder": "^4.23.3",
+    "dotenv": "^17.4.2",
+    "openai": "^4.104.0",
+    "restify": "^11.1.0"
+  }
+}
